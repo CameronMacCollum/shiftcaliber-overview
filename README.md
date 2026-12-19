@@ -10,15 +10,6 @@ ShiftCaliber replaces paper checklists, scattered forms and spreadsheets with on
 
 ---
 
----|
-| ![Leader workspace](images/leader-workspace.png) | ![Team sign-in](images/team-sign-in.png) |
-
-| Slack shift report | Evaluation results |
-|---|---|
-| ![Slack shift report](images/slack-report.png) | ![Evaluation results](images/evaluation-results.png) |
-
----
-
 ## Screenshots
 
 | Current shift (leader workspace) | Team sign-in |
