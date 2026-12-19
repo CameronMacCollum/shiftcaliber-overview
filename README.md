@@ -19,6 +19,20 @@ ShiftCaliber replaces paper checklists, scattered forms and spreadsheets with on
 
 ---
 
+## Screenshots
+
+| Current shift (leader workspace) | Team sign-in |
+|---|---|
+| ![Current shift](images/current-shift.png) | ![Team sign-in](images/team-sign-in.png) |
+
+| Slack shift report | Development results |
+|---|---|
+| ![Slack shift report](images/slack-report.png) | ![Development results](images/development-results.png) |
+
+<sub>Team member names are blurred for privacy.</sub>
+
+---
+
 ## Features
 
 - **Shift operations:** departments, stations, checklists, cleaning chores and shift reports, all configured per restaurant
